@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuración local / secretos (API keys)
+.env
+config/local_config.yaml
+
+# Base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / editores
+.vscode/
+.idea/
+
+# SO
+Thumbs.db
+desktop.ini
+.DS_Store
